@@ -24,3 +24,6 @@ To create a build file use
 ```html
 npm run build:tailwind
 ```
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0e23b581-41b6-48b6-ab7f-c10288e42c6c" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/947873fc-f456-4230-9e4d-4ec5e1acb67f" />
