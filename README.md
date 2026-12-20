@@ -1,31 +1,79 @@
+# North Business
 
-## Usage
+North Business is a responsive business landing-page template. It presents a modern product or agency brand through a hero section, social proof, partner logos, feature explanations, product/dashboard visuals, and conversion-focused calls to action.
 
-* This template uses tailwind css every tailwind class are prefixed with `tw-`, to help differentiate
-  between tailwind classes and other classes  
+## Purpose
 
-During development add the following to head tag
+The project is a reusable marketing-site foundation rather than a backend service. Its purpose is to communicate a business value proposition quickly, establish trust with recognizable brand imagery, explain product capabilities, and guide a visitor toward a next action.
 
-```html
-<link rel="stylesheet" href="tailwind-runtime.css"><!--replace with path to your tailwind runtime-->
+## Visitor flow
+
+```text
+Landing page
+  -> hero: understand the promise
+  -> partner logos and social proof: build trust
+  -> feature sections: understand capabilities
+  -> product/dashboard imagery: see the experience
+  -> CTA: continue to the business conversion path
 ```
-During production use
 
-```html
-<link rel="stylesheet" href="tailwind-build.css"><!--replace with path to your tailwind build-->
-```
+## Page and asset structure
 
-To start Tailwind during development use
-```html
+- `index.html`: page content and layout
+- `css/index.css`: custom styles
+- `css/tailwind-runtime.css`: development-oriented Tailwind output
+- `css/tailwind-build.css`: production-oriented generated output
+- `assets/images/home/`: hero and product imagery
+- `assets/images/brand-logos/`: partner/social-proof logos
+- `assets/images/people/`: testimonial or audience imagery
+- `assets/logo/`: brand assets
+- `tailwind.config.js`: Tailwind configuration
+- `index.js`: project JavaScript entry point
+
+## Styling workflow
+
+The template prefixes Tailwind utility classes with `tw-` to reduce collisions with existing CSS.
+
+Development:
+
+```bash
+npm install
 npm run start:tailwind
 ```
 
-To create a build file use
-```html
+Production CSS build:
+
+```bash
 npm run build:tailwind
 ```
+
+Open `index.html` directly for a static preview, or use the project’s configured development server.
+
+## Design principles
+
+- Make the primary value proposition visible without scrolling.
+- Use visual hierarchy to separate promise, proof, features, and conversion.
+- Reuse assets consistently across desktop and mobile layouts.
+- Keep generated CSS separate from runtime/development CSS.
+- Replace placeholder brand, customer, and product content before production use.
+
+## Deployment
+
+A deployed preview is available at:
+
 https://north-buisiness-oyn7mkdx8-akmalinnns-projects.vercel.app/
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0e23b581-41b6-48b6-ab7f-c10288e42c6c" />
+For production, generate the Tailwind build, serve the static files from a CDN or static host, and verify image paths and responsive breakpoints.
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/947873fc-f456-4230-9e4d-4ec5e1acb67f" />
+## Customization checklist
+
+- Replace the placeholder business name and copy.
+- Replace partner and testimonial imagery with licensed assets.
+- Add real links to navigation and CTA buttons.
+- Add analytics with a documented privacy policy.
+- Test keyboard navigation, contrast, mobile layout, and image loading.
+- Optimize large images before deployment.
+
+## License
+
+No license is currently declared. Add one before distributing the template.
