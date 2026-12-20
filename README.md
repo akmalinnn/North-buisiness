@@ -1,5 +1,7 @@
 # North Business
 
+> **Project created:** 2024-11-12 (original repository creation date)
+
 North Business is a responsive business landing-page template. It presents a modern product or agency brand through a hero section, social proof, partner logos, feature explanations, product/dashboard visuals, and conversion-focused calls to action.
 
 ## Purpose
